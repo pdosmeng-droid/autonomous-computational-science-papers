@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International License (CC BY 4.0)
+
+Applies to original manuscript text and figures in this repository, where the
+repository owner has the right to license them.
+
+You are free to: Share (copy and redistribute) and Adapt (remix, transform,
+build upon) the material for any purpose, even commercially, under the terms
+of the license.
+
+You must give appropriate credit, provide a link to the license, and indicate
+if changes were made.
+
+The full legal text is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This is a human-readable summary, not a substitute for the license.

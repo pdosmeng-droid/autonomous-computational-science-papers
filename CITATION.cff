@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you reference this repository, cite it as an AI-generated research archive."
+title: "Autonomous Computational Science Papers"
+abstract: "Public archive of AI-generated, internally machine-reviewed computational-science manuscripts produced by the TCARS autonomous research system."
+type: dataset
+authors:
+  - name: "TCARS Autonomous Research System"
+    affiliation: "AI-generated; no human authorship claimed for manuscripts"
+version: 0.1.0
+license: CC-BY-4.0
+repository-code: "https://github.com/pdosmeng-droid/autonomous-computational-science-papers"
+keywords:
+  - computer-aided science
+  - AI-generated research
+  - reproducibility
