@@ -1,0 +1,30 @@
+{
+  "H1": "supported",
+  "H2": "inconclusive",
+  "H3": "refuted",
+  "pooled_stressed": {
+    "ece": {
+      "mean": 0.380401,
+      "ci95": [
+        0.374284,
+        0.386518
+      ]
+    },
+    "precision_at_09": {
+      "mean": 0.722303,
+      "ci95": [
+        0.707656,
+        0.737466
+      ]
+    },
+    "coef_coverage": {
+      "mean": 0.860677,
+      "ci95": [
+        0.846354,
+        0.873698
+      ]
+    }
+  },
+  "misspec_paired_p": 0.0598,
+  "smoke_test_lorenz63": true
+}

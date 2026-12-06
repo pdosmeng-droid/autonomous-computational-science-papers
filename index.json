@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "autonomous-computational-science-papers",
   "disclosure": "AI-generated research manuscript; internally machine-reviewed; not human peer-reviewed.",
-  "updated_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T12:45:00Z",
   "papers": [
     {
       "paper_id": "CS-000001",
@@ -12,6 +12,15 @@
       "path": "papers/CS-000001/",
       "pdf": "papers/CS-000001/paper.pdf",
       "manifest": "papers/CS-000001/manifest.json"
+    },
+    {
+      "paper_id": "CS-000002",
+      "title": "Calibration of bagged sparse equation discovery under measurement noise, finite sampling, and library misspecification",
+      "version": "1.0",
+      "status": "released",
+      "path": "papers/CS-000002/",
+      "pdf": "papers/CS-000002/paper.pdf",
+      "manifest": "papers/CS-000002/manifest.json"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "verdict": "PASS",
+  "score": 92,
+  "major_issues": 0,
+  "claims": [
+    {
+      "claim": "1. 数据真实性与A/B对账：双独立实现（A/B）在修正B的常数项bug并重跑后，432行主网格与12行misspec数据完全一致（max_abs_diff=0.0，violations=0），smoke test通过。无任何编造或篡改迹象，具备进入写稿阶段的数据基础。",
+      "severity": "info",
+      "fix": "无需重跑实验，写稿时直接引用对账后一致的results/metrics与summary数据。"
+    },
+    {
+      "claim": "2. H1判定（supported）：stressed cells的pooled ECE=0.380401（95% CI [0.374284, 0.386518] > 0.10）、precision@0.9=0.722303（95% CI [0.707656, 0.737466] < 0.80），严格满足预设支持阈值，判定supported完全正确。",
+      "severity": "info",
+      "fix": "写稿时同时报告点估计与95% bootstrap CI。"
+    },
+    {
+      "claim": "3. H2判定（inconclusive）与noise=0退化现象：pooled coef_coverage=0.860677（95% CI [0.846354, 0.873698]），落在[0.85, 0.90)区间，按预设规则判定inconclusive完全合规。但数据显示所有noise>=0.05的stressed格子覆盖率均在0.917–1.000之间，拉低pooled均值的原因是noise=0.0且N<=200格子（如LV N=200 cov=0.000、VDP N=200 center cov=0.104）中无噪声导致的bootstrap方差坍缩与数值微分确定性截断偏差的叠加。",
+      "severity": "minor",
+      "fix": "写稿时必须诚实报告H2按预设合并规则为inconclusive，同时给出按noise分层的覆盖率分解，明确解释noise=0.0格子的bootstrap退化机制，避免误导读者认为有噪声时区间覆盖不足。"
+    },
+    {
+      "claim": "4. H3判定（refuted）与检验力局限：misspec_paired_p=0.0598（>=0.05），按协议§2判定refuted严格合规；但仅基于12个种子的配对二元指标（n=12），检验力有限且p值处于边缘。",
+      "severity": "minor",
+      "fix": "写稿时明确将n=12样本量导致的低统计检验力作为Limitations讨论，不得将p=0.0598过度解读为“证明无差异”。"
+    },
+    {
+      "claim": "5. 协议偏离裁决与诚信记录：B实现早期未强制置零index 0常数项的bug已由独立裁决识别、修正并重跑对账至0.0差异，过程完全透明且未修改锁定协议。",
+      "severity": "info",
+      "fix": "建议在论文Methods或Reproducibility小节简要记录该双实现交叉验证与bug修正过程，作为科研诚信与可复现性证据。"
+    },
+    {
+      "claim": "6. 参考文献真实性：Brunton 2016、Fasel 2022、Kaptanoglu 2022为可核实文献；Hirsh 2022与Delahunt 2022仍标注[to be verified]。",
+      "severity": "minor",
+      "fix": "写稿阶段严禁引用未核实文献，仅保留已核实引用或经人工核验确认bibliographic信息完全准确后再纳入。"
+    },
+    {
+      "claim": "7. 泄漏/过拟合/选择性报告风险：全合成数据、固定lam=0.05且无held-out调参，无数据泄漏或过拟合风险；summary字段smoke_test_lorenz63命名沿用模板但实际对应LV/VDP冒烟测试。主要风险在于若仅报合并指标而隐瞒noise=0退化或n=12检验力不足将构成选择性报告。",
+      "severity": "info",
+      "fix": "按第3、4条要求完整披露分层结果与检验力限制，并在附录/代码说明中注明smoke_test_lorenz63键名对应的实际系统为LV与VDP。"
+    }
+  ],
+  "note": "证据链完整、双实现零误差对账通过，所有假设判定严格遵循锁定协议。准予进入写稿阶段（PASS），但稿件必须包含noise=0覆盖率退化机制的分层说明、H3在n=12下的检验力局限声明，以及剔除未核实文献。"
+}

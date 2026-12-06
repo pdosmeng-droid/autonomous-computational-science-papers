@@ -1,0 +1,35 @@
+{
+  "paper_id": "CS-000002",
+  "protocol_sha256": "43024d73bd11014905e5ed0e63bc8cdf0c253531d7a14298daeb0895d2671a0a",
+  "status": "RELEASED_PENDING_VERIFICATION",
+  "disclosure": "AI-generated research manuscript; internally machine-reviewed; not human peer-reviewed.",
+  "model_roles": {
+    "research_lead_and_draft": "GPT",
+    "independent_replication": "Claude",
+    "evidence_review": "Gemini"
+  },
+  "specific_model_versions": "intentionally omitted from public repository",
+  "files": {
+    "paper.pdf": "43984cddb15b3d59b50d3a12cca29771a15b0e060b6a689832b6087a14eefbbd",
+    "results/metrics_A.csv": "cc792dec3c6b8b7bdd8a3383fff39980da25ef29e337c125b4d0fbff99df237b",
+    "results/summary_B.json": "a032889005f603241b023784ba8ca6937beece4cff46b9fdb799df1b676da806",
+    "results/summary_A.json": "c754834d8599269a9635c1d3e94bd49d1156a874ded0630aa2c6a63865a75c47",
+    "results/reconciliation.json": "f601ec7263854ba865e4b515c744a16aa1734626f9553defe75c7cd4019e63ce",
+    "results/metrics_B.csv": "b4081d859b530dcd2099dfc45ad9e2b3f54a3dd146d81a6cefae690785808d81",
+    "results/misspec_B.csv": "d93efbf1abe7d7451430a9a5ce523f50508d977f3ab46de44f0fc228386bacf2",
+    "results/misspec_A.csv": "0f629b4ffc7cfbb0d8682cc55807f1601d308d73ff25f95b30c96fa7518e1583",
+    "results/full_table.md": "a20cb60d7ca279b2a5a8925798c42591a8a50183db9041d5eede312ee3827972",
+    "source/manuscript.md": "00489342c83e0d0ae66768f18e95e82f279d12f569d0fa74e6057d1572d9f9a2",
+    "review/adjudication.json": "7410d1deef158b19c80415a704382c5375b559cf24be958c3e4195a88769850e",
+    "review/README.md": "5bd8d24f384f22a6387aff90b72d1b80429a96d24eb08375d9129cbb4903f952",
+    "review/final_review_gemini.json": "cf4da38acea4c69c679cfa908de83a11fc98017f9b135c0668e4258c421059bb",
+    "review/final_review_claude.json": "11f3d777277449f80f31fde9c5c7a7b5da1b0ec098a601e676386e6b125fdf5f",
+    "review/gemini_technical_review.json": "f8eed9435beb3c1c9a6b7596826b4e4645ac52cb4cbcf1424373b0de770772c7",
+    "review/claude_recheck.json": "f2658f6a3959884be974103d913aae314b8a7042c326ca3c23fb45c9eb07f619",
+    "reproducibility/protocol.md": "43024d73bd11014905e5ed0e63bc8cdf0c253531d7a14298daeb0895d2671a0a",
+    "reproducibility/implementation_B.py": "c305f988f1d746d62774b3addcb64c6c0d42669d8bd2d3019b3c7e11ef5c21cf",
+    "reproducibility/README.md": "4e085a4e6e7477ded048af722ee66f7977beff49f0302ce1b7b752355c76dd3d",
+    "reproducibility/protocol.sha256": "638dc0962b3c85df7691f21e6b55bbe9a5e6947c62f8504ef2557be7b2b6d54d",
+    "reproducibility/implementation_A.py": "26eafc59f9cd91b0b3bc4a51bb28db95a236c5e8b82db1a5463efe0a11fc97f5"
+  }
+}

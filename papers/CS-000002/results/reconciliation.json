@@ -1,0 +1,19 @@
+{
+  "rows_A": 432,
+  "rows_B": 432,
+  "common": 432,
+  "only_A": 0,
+  "only_B": 0,
+  "max_abs_diff": {
+    "ece": 0.0,
+    "precision_at_09": 0.0,
+    "coef_coverage": 0.0,
+    "tpr": 0.0,
+    "fpr": 0.0
+  },
+  "violations": 0,
+  "tol": 0.0001,
+  "within_tol": true,
+  "misspec_max_diff": 0.0,
+  "misspec_correct_max_diff": 0.0
+}
