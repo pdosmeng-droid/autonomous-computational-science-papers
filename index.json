@@ -3,5 +3,15 @@
   "repository": "autonomous-computational-science-papers",
   "disclosure": "AI-generated research manuscript; internally machine-reviewed; not human peer-reviewed.",
   "updated_at": "2026-12-06T00:00:00Z",
-  "papers": []
+  "papers": [
+    {
+      "paper_id": "CS-000001",
+      "title": "Natural-frequency misspecification and posterior interval coverage in a physics-informed oscillator model",
+      "version": "1.0",
+      "status": "released",
+      "path": "papers/CS-000001/",
+      "pdf": "papers/CS-000001/paper.pdf",
+      "manifest": "papers/CS-000001/manifest.json"
+    }
+  ]
 }

@@ -1,0 +1,23 @@
+{
+  "status": "EXPLORATORY_NOT_PREREGISTERED",
+  "summary": {
+    "10": {
+      "mean_coverage_fixed": 0.9958,
+      "mean_coverage_MLII": 0.9738,
+      "mean_sf2_ml": 0.5132,
+      "mean_ell_ml": 2.4568
+    },
+    "20": {
+      "mean_coverage_fixed": 0.9872,
+      "mean_coverage_MLII": 0.9782,
+      "mean_sf2_ml": 0.5662,
+      "mean_ell_ml": 2.7042
+    },
+    "40": {
+      "mean_coverage_fixed": 0.979,
+      "mean_coverage_MLII": 0.9573,
+      "mean_sf2_ml": 0.6446,
+      "mean_ell_ml": 2.9463
+    }
+  }
+}

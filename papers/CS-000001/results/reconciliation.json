@@ -1,0 +1,18 @@
+{
+  "protocol_tolerance": 0.0001,
+  "rows_A": 1980,
+  "rows_B": 1980,
+  "common_keys": 1980,
+  "pairs_checked": 1980,
+  "max_abs_discrepancy": {
+    "rmse": 2.3110572767298665e-07,
+    "coverage": 0.0050000000000000044,
+    "nll": 3.390445003637055e-06
+  },
+  "pairs_over_tolerance": {
+    "rmse": 0,
+    "coverage": 1,
+    "nll": 0
+  },
+  "verdict": "REVIEW"
+}

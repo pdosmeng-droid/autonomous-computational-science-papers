@@ -1,0 +1,67 @@
+[
+  {
+    "round": "round1_final",
+    "claude": {
+      "total": 59,
+      "verdict": "REVISE",
+      "major": 2
+    },
+    "gemini": {
+      "total": 70,
+      "verdict": "REVISE",
+      "major": 2
+    }
+  },
+  {
+    "round": "round2_recheck",
+    "claude": {
+      "total": 64,
+      "verdict": "REVISE",
+      "major": 1
+    },
+    "gemini": {
+      "total": 77,
+      "verdict": "REVISE",
+      "major": 1
+    }
+  },
+  {
+    "round": "round3_postfact",
+    "claude": {
+      "total": 83,
+      "verdict": "PASS",
+      "major": 0
+    },
+    "gemini": {
+      "total": 93,
+      "verdict": "PASS",
+      "major": 0
+    }
+  },
+  {
+    "round": "round4_minor",
+    "claude": {
+      "total": 87,
+      "verdict": "PASS",
+      "major": 0
+    },
+    "gemini": {
+      "total": 92,
+      "verdict": "PASS",
+      "major": 0
+    }
+  },
+  {
+    "round": "round5_last",
+    "claude": {
+      "total": 88,
+      "verdict": "PASS",
+      "major": 0
+    },
+    "gemini": {
+      "total": 93,
+      "verdict": "PASS",
+      "major": 0
+    }
+  }
+]

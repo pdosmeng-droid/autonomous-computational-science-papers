@@ -1,0 +1,36 @@
+{
+  "paper_id": "CS-000001",
+  "protocol_sha256": "5fabb792cdc15dfffe32482f093cb847b0fac579f6d050ba79ad04464ef1537c",
+  "status": "RELEASED_PENDING_VERIFICATION",
+  "disclosure": "AI-generated research manuscript; internally machine-reviewed; not human peer-reviewed.",
+  "model_roles": {
+    "research_lead_and_draft": "GPT",
+    "independent_replication": "Claude",
+    "evidence_review": "Gemini"
+  },
+  "specific_model_versions": "intentionally omitted from public repository",
+  "files": {
+    "paper.pdf": "9e67dc20cad624186f6dc19e0d54ef63b60a19a98f618eaf1c05397fd4617946",
+    "results/metrics_A.csv": "8e262456bce05fe2cb2ccbe82c67a3996724fe8a0f5a500483e831483931d903",
+    "results/summary_B.json": "bf9d20ae1842f1603873a6156bcf4449f20f73cbcc66e89e54b901b63bf3348c",
+    "results/summary_A.json": "36cc1d14e40062d328a918a866667be4f8e4708a24374851a5993ee4bf01702a",
+    "results/reconciliation.json": "c39126d745609c1adf48de022d822868939b8073a2f20f77cdd3998e67c25902",
+    "results/metrics_B.csv": "c872d4aff911bd5d550a5364bff4afa6b9264f99849f4189fca17c7fe7de69b1",
+    "results/full_summary.json": "7159c6fffd7446445175d48fbc9cfc8596561c6f60dc7893c91e34d85d183886",
+    "results/exploratory_summary.json": "bee512278251d38ed029c47405a108dc61dc766019ff4cfd1961e84fcafb7d13",
+    "results/exploratory.csv": "1b5247835f38cf6d9ca2f153942477ab754a5a0be853cb892d5c13fbbd83a183",
+    "source/manuscript.md": "4b031860adbf6d2c3c3eac6705d188ea05f10a1cbb262109f31fe61e6191ad36",
+    "review/README.md": "6780a2ddd3338f7a2f7e5ea6cc16a663082103111ea25a90c4f510a3ebfa0fa6",
+    "review/final_review_gemini.json": "f7b9375e93cc0da3af10d1d570215da41e36270c505305e725bceb280bd50eb4",
+    "review/final_review_scores.json": "37c721981a2fdb89943a7fcbc703c7fe17c634303bd08e498970c2dd0b73d862",
+    "review/final_review_claude.json": "76bdee194e677729feaf7a075c1678ccd49fc095a27c3c51f9e82640e6cc73a9",
+    "review/review_trajectory.json": "70d64d5ddc8c850b4c292db3591e755a8dc86ecdd208c1192e769fa6c451de89",
+    "review/gemini_technical_review.json": "318b8173c08e28dcca26933ec601ddc64c643ccd7f451f3c872eff74523ce822",
+    "reproducibility/protocol.md": "5fabb792cdc15dfffe32482f093cb847b0fac579f6d050ba79ad04464ef1537c",
+    "reproducibility/implementation_B.py": "9acbd826c4d7e3cd9fc058684850f2cf003386fee061f76def1b39f116091cba",
+    "reproducibility/README.md": "9afb68c1aee9acedb5335a6509de599526ed528caaca12dbc699b5886039b4a7",
+    "reproducibility/protocol.sha256": "17b6cfd92be3fe4a0e51091eb350b9c38e62f59cf28a939dc46cd9e9228d9621",
+    "reproducibility/exploratory_analysis.py": "426a303522650d5207744c9f2389e7dd3ebdae648e71337783d1bc94565ff20b",
+    "reproducibility/implementation_A.py": "e7c4ad87d33167d80b21a941b66df54b1a754ef4eb18824f7b6438ed8f9cd0c4"
+  }
+}
